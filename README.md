@@ -1,7 +1,7 @@
 # marfern3.github.io
 
 Personal portfolio and security notebook of Marco Fernández Callejón —
-AI developer moving into offensive security (Bern, Switzerland).
+AI developer moving into offensive security.
 
 A single static page: `index.html`. No build step, no dependencies to install
 (the only external script is `marked`, loaded from a CDN for the writeups).
